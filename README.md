@@ -1,8 +1,9 @@
-# charon9584-QuestNavHud
+# QuestNavHud
 
 A lightweight, native-style in-raid quest objective compass HUD for **SPT 5.0** (EFT 1.3.5 / Unity 6 / BepInEx 6 IL2CPP).
 
 - **GUID**: `com.charon9584.questnavhud`
+- **Plugin Name**: `charon9584-QuestNavHud`
 - **Author**: `charon9584`
 - **Type**: Standalone, client-only BepInEx 6 (IL2CPP) plugin
 
@@ -27,11 +28,11 @@ A lightweight, native-style in-raid quest objective compass HUD for **SPT 5.0** 
 
 ## Installation
 
-1. Download `charon9584-QuestNavHud-1.0.0.7z`.
+1. Download `QuestNavHud-1.0.0.7z`.
 2. Extract directly into your SPT root folder so the files land at:
    ```text
-   <SPT Root>\BepInEx\plugins\charon9584-QuestNavHud\charon9584-QuestNavHud.dll
-   <SPT Root>\BepInEx\plugins\charon9584-QuestNavHud\LICENSE
+   <SPT Root>\BepInEx\plugins\QuestNavHud\QuestNavHud.dll
+   <SPT Root>\BepInEx\plugins\QuestNavHud\LICENSE
    ```
 3. Launch the game. Open the **Tasks** tab to click the dot on any quest avatar, and press **F12** to customize appearance and layout.
 
@@ -59,7 +60,7 @@ Then run:
 dotnet build QuestNavHud.csproj -c Release
 ```
 
-The compiled DLL will be output to `bin\Release\charon9584-QuestNavHud.dll`.
+The compiled DLL will be output to `bin\Release\QuestNavHud.dll`.
 
 ## License
 
