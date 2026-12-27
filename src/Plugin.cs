@@ -17,8 +17,8 @@ namespace QuestNavHud
     [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
     public sealed class Plugin : BasePlugin
     {
-        public const string PluginGuid = "com.tkf.questnavhud";
-        public const string PluginName = "QuestNavHud";
+        public const string PluginGuid = "com.charon9584.questnavhud";
+        public const string PluginName = "charon9584-QuestNavHud";
         public const string PluginVersion = "1.0.0";
 
         internal static new ManualLogSource Log;

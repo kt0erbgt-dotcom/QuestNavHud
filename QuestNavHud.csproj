@@ -1,13 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <AssemblyName>QuestNavHud</AssemblyName>
+    <AssemblyName>charon9584-QuestNavHud</AssemblyName>
     <RootNamespace>QuestNavHud</RootNamespace>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <Version>1.0.0</Version>
+    <Authors>charon9584</Authors>
+    <Product>charon9584-QuestNavHud</Product>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <!-- Override via -p:GameRoot="C:\Path\To\SPT" or a local Directory.Build.props.user file -->
